@@ -15,6 +15,7 @@ I teach developers what I use in production: practical, project-based courses on
 #### AI Coding Courses
 
 <p>
+  <a href="https://go.dvasyliev.com/django-security"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/django-security.png" width="150" alt="Django Security Masterclass: Find Vulnerabilities with AI" title="Find and fix Django security issues with AI"/></a>
   <a href="https://go.dvasyliev.com/harness-engineering"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/harness-engineering.png" width="150" alt="Claude Code Harness Engineering: Make AI Agents Reliable" title="Make AI agents check their own work"/></a>
   <a href="https://go.dvasyliev.com/evaluating-ai-code"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/evaluating-ai-code.png" width="150" alt="AI Code Review: Evaluate Python Code with Confidence" title="Review AI-written Python code"/></a>
   <a href="https://go.dvasyliev.com/cca-f"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/cca-f.png" width="150" alt="Claude Certified Architect CCAR-F Exam Prep: Real AI Project" title="Exam prep with a real project"/></a>
