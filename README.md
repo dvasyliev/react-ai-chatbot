@@ -15,7 +15,7 @@ I teach developers what I use in production: practical, project-based courses on
 #### Claude Code & AI Agents
 
 <p>
-  <a href="https://go.dvasyliev.com/spec-driven-development"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/spec-driven-development.png" width="150" alt="Spec-Driven Development with OpenSpec and AI Agents" title="Write the spec first, then let AI build it"/></a>
+  <a href="https://go.dvasyliev.com/spec-driven-development"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/spec-driven-development.png" width="150" alt="Claude Code Spec-Driven Development: Plan Before AI Codes" title="Write the spec first, then let AI build it"/></a>
   <a href="https://go.dvasyliev.com/harness-engineering"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/harness-engineering.png" width="150" alt="Claude Code Harness Engineering: Make AI Agents Reliable" title="Make AI agents check their own work"/></a>
   <a href="https://go.dvasyliev.com/cca-f"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/cca-f.png" width="150" alt="Claude Certified Architect CCAR-F Exam Prep: Real AI Project" title="Exam prep with a real project"/></a>
   <a href="https://go.dvasyliev.com/openclaw"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/openclaw.png" width="150" alt="OpenClaw for Developers: AI Coding Crash Course" title="Your own AI agent on a VPS"/></a>
