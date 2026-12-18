@@ -15,6 +15,7 @@ I teach developers what I use in production: practical, project-based courses on
 #### Claude Code & AI Agents
 
 <p>
+  <a href="https://go.dvasyliev.com/forward-deployed-engineer"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/forward-deployed-engineer.png" width="150" alt="Forward Deployed Engineer Bootcamp: Ship AI for Real Clients" title="Take an AI pilot from client call to production"/></a>
   <a href="https://go.dvasyliev.com/spec-driven-development"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/spec-driven-development.png" width="150" alt="Claude Code Spec-Driven Development: Plan Before AI Codes" title="Write the spec first, then let AI build it"/></a>
   <a href="https://go.dvasyliev.com/harness-engineering"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/harness-engineering.png" width="150" alt="Claude Code Harness Engineering: Make AI Agents Reliable" title="Make AI agents check their own work"/></a>
   <a href="https://go.dvasyliev.com/cca-f"><img src="https://raw.githubusercontent.com/dvasyliev/dvasyliev/main/courses/cca-f.png" width="150" alt="Claude Certified Architect CCAR-F Exam Prep: Real AI Project" title="Exam prep with a real project"/></a>
